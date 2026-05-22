@@ -1,16 +1,31 @@
-# React + Vite
+# 🌈 Dynamic Background Color Changer (Built with React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, interactive web application built using React.js that allows users to dynamically change the background color of the page. This project focuses on React state management and component-driven UI development.
 
-Currently, two official plugins are available:
+## 🔗 Live Demo
+Check out the live application here: [https://background-color-change-omega.vercel.app/](https://background-color-change-omega.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
+* **Reactive UI:** Instant background color updates driven by React state changes.
+* **Component-Based Architecture:** Clean and modular code structure.
+* **Vite Powered:** Fast development and optimized production build.
+* **Fully Responsive:** Looks and works great on mobile, tablet, and desktop screens.
 
-## React Compiler
+## 🛠️ Technology Stack
+* **React.js:** Library for building the user interface.
+* **JavaScript (ES6+):** Core logic and event handling.
+* **CSS3:** Styling, centering layouts, and visual design.
+* **Vite:** Next-generation frontend tooling.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 💡 Learning Outcomes
+Through this project, I strengthened my understanding of:
+1.  **React Hooks (`useState`):** Managing dynamic component states to update the UI efficiently without manual DOM manipulation.
+2.  **Event Handling in React:** Using synthetic events like `onClick` to trigger functions.
+3.  **Inline Styling / Dynamic CSS:** Binding React state variables directly to style attributes.
 
-## Expanding the ESLint configuration
+## 👤 Author
+**Himanshu**
+* GitHub: [@Himanshukans](https://github.com/Himanshukans)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+*Created as part of my ReactJS learning journey.*
